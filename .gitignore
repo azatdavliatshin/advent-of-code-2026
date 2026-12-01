@@ -1,0 +1,6 @@
+/target
+/inputs
+/puzzles
+/logs
+.session
+.DS_Store
